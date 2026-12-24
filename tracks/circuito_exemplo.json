@@ -1,0 +1,78 @@
+{
+  "name": "Circuito Exemplo",
+  "descricao": "Traçado fictício para estudo: reta longa, grampo, chicanes e curvas de alta.",
+  "segments": [
+    {
+      "type": "straight",
+      "length": 1050
+    },
+    {
+      "type": "corner",
+      "radius": 35,
+      "angle": 90,
+      "dir": "L"
+    },
+    {
+      "type": "straight",
+      "length": 300
+    },
+    {
+      "type": "corner",
+      "radius": 110,
+      "angle": 30,
+      "dir": "R"
+    },
+    {
+      "type": "corner",
+      "radius": 110,
+      "angle": 30,
+      "dir": "L"
+    },
+    {
+      "type": "straight",
+      "length": 200
+    },
+    {
+      "type": "corner",
+      "radius": 160,
+      "angle": 90,
+      "dir": "L"
+    },
+    {
+      "type": "straight",
+      "length": 1115.0
+    },
+    {
+      "type": "corner",
+      "radius": 60,
+      "angle": 90,
+      "dir": "L"
+    },
+    {
+      "type": "straight",
+      "length": 150
+    },
+    {
+      "type": "corner",
+      "radius": 110,
+      "angle": 30,
+      "dir": "R"
+    },
+    {
+      "type": "corner",
+      "radius": 110,
+      "angle": 30,
+      "dir": "L"
+    },
+    {
+      "type": "straight",
+      "length": 235.0
+    },
+    {
+      "type": "corner",
+      "radius": 250,
+      "angle": 90,
+      "dir": "L"
+    }
+  ]
+}
